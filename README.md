@@ -1,6 +1,6 @@
 # sendora/sendora-laravel
 
-[Sendora](https://sendora.se), transactional email delivery, for Laravel.
+[Sendora](https://sendora.se), email through an API and SMTP, for Laravel.
 It puts the API's clients in Laravel's container, with a facade. It sends
 Laravel's mail through the API with `MAIL_MAILER=sendora`. And it fires a
 Laravel event for each webhook, from a route that checks its signature.

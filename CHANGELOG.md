@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.1
+
+- The README says that Sendora handles transactional email, broadcasts and
+  inbound email, not transactional email alone. No code changes.
+
 ## 2.0.0
 
 - Each mail of a queued job goes under an idempotency key made from the
