@@ -71,9 +71,9 @@ php artisan vendor:publish --tag=sendora-config
   each webhook has its own.
 
 A client is built on first use, so an app that never calls Sendora needs
-no key. A client without its key throws `Sendora\Exception\InvalidArgumentException`,
-naming the variable. A setting of the wrong type throws it too, naming
-the setting.
+no key. A client without its key throws
+`Sendora\Exception\InvalidArgumentException`, naming the variable. A
+setting of the wrong type throws it too, naming the setting.
 
 ## Sending mail
 
@@ -546,10 +546,10 @@ or at this README.
 
 The package follows semantic versioning. A breaking change comes only in
 a major version: a renamed or removed class, method, setting or event, or
-a changed default. A minor adds them, and a patch fixes a bug. Each release
-requires the major of `sendora/sendora-php` that it was tested with, from
-1.0.0, and Composer installs it beside the package. `CHANGELOG.md` lists
-what each release changed.
+a changed default. A minor adds them, and a patch fixes a bug. Each
+release requires `sendora/sendora-php` within the major that it was
+tested with, and Composer installs it beside the package. `CHANGELOG.md`
+lists what each release changed.
 
 ## Docs
 

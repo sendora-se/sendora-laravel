@@ -161,9 +161,6 @@ final class SendoraServiceProvider extends ServiceProvider
     }
 
     /**
-     * A client's arguments, from the settings, and from a mailer's own key
-     * and address where it has them.
-     *
      * @param array<array-key, mixed> $mailer
      *
      * @return array{token: null|string, baseUrl: null|string, timeout: float, maxRetries: int, httpClient: null|ClientInterface, requestFactory: null|RequestFactoryInterface, streamFactory: null|StreamFactoryInterface, logger: LoggerInterface}
@@ -220,7 +217,6 @@ final class SendoraServiceProvider extends ServiceProvider
         throw new InvalidArgumentException('sendora.max_retries must be a whole number.');
     }
 
-    /** The PSR-18 client that `sendora.http_client` names in the container. */
     private static function httpClient(Container $app, mixed $name): ?ClientInterface
     {
         if ($name === null || $name === '') {

@@ -7,5 +7,5 @@ namespace Sendora\Laravel;
 /** The package's version, which `CHANGELOG.md` names first. */
 final class Version
 {
-    public const VERSION = '2.0.1';
+    public const VERSION = '2.0.2';
 }

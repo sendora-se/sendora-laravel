@@ -43,7 +43,6 @@ final readonly class WebhookSettings
         );
     }
 
-    /** Whether the route exists: turned on, with a secret to check deliveries with. */
     public function routed(): bool
     {
         return $this->enabled && $this->secrets !== [];

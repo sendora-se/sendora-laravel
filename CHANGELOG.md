@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.2
+
+- The README says that each release requires `sendora/sendora-php`
+  within the major it was tested with. It no longer says from 1.0.0, since
+  the package requires 1.5 or newer. No code changes.
+
 ## 2.0.1
 
 - The README says that Sendora handles transactional email, broadcasts and
